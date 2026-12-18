@@ -1,0 +1,6 @@
+{
+  "name": "ROYAL TASTE – Restaurant & Food",
+  "description": "Luxury multi-cuisine restaurant & online food ordering platform with Google Sheets database and Google Apps Script backend integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
